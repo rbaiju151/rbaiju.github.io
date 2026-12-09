@@ -13,13 +13,13 @@ Case-study images live in `assets/images/`. Unfilled slots contain a small trans
 | Page | Image filenames inside `assets/images/` |
 | --- | --- |
 | Home banner | `hero.png` is a generated concept image. Replace it with a wide photo, ideally with the subject on the right. |
-| Suspension | `suspension-skidpad-settling.png`, `suspension-damper-response.png`, `suspension-assembly.png`, `suspension-clearance-study.png`, `suspension-bellcrank-fea.png`, `suspension-tab-fea.png`, `suspension-lathe-parts.jpg`, `suspension-cnc-bellcranks.jpg`, `suspension-monocoque-scan.png`, `suspension-track-mmd.png` |
+| Suspension | `suspension-car-cover.webp` (homepage cover), `suspension-skidpad-settling.png`, `suspension-damper-response.png`, `suspension-assembly.png`, `suspension-clearance-study.png`, `suspension-bellcrank-fea.png`, `suspension-tab-fea.png`, `suspension-lathe-parts.jpg`, `suspension-cnc-bellcranks.jpg`, `suspension-monocoque-scan.png`, `suspension-track-mmd.png` |
 | Anti-roll bar | `bar-assembly.png`, `bar-packaging.png`, `bar-sizing.png`, `bar-fabrication.webp`, `bar-fea.png`, `bar-validation.webp` |
 | Vehicle dynamics | `dynamics-cover.png`, `dynamics-test.png`, `dynamics-signals.png`, `dynamics-model.png`, `dynamics-comparison.png`, `dynamics-validation.png` |
 | CarMaker automation | `automation-cover.png`, `automation-scenario.png`, `automation-workflow.png`, `automation-batch.png`, `automation-results.png`, `automation-validation.png` |
 | Milwaukee Tool internship | `milwaukee-cover.png`, `milwaukee-failure-analysis.png`, `milwaukee-simulation.png`, `milwaukee-validation.png`, `milwaukee-workflow.png` |
 
-Cover images appear on both the home page and the case-study page. The home grid crops covers to a wide frame. Case-study frames show the full image, so plots and CAD annotations will stay in view.
+The home grid displays project covers in a wide frame. Case-study frames show the full image, so plots and CAD annotations will stay in view.
 
 ## Personalize the content
 
