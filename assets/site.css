@@ -157,6 +157,7 @@ p { text-wrap: pretty; }
 .case-figure .media.is-bar { aspect-ratio: auto; }
 .case-figure .media.is-bar img { position: static; height: auto; }
 .bar-sizing-figures { grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr); }
+.fea-figure { max-width: 680px; }
 .project-next { background: #efede7; border-top: 1px solid var(--line); padding: 29px 0 32px; }
 .project-next a { display: flex; align-items: center; justify-content: space-between; gap: 18px; text-decoration: none; }
 .project-next a:hover { color: var(--accent-dark); }
