@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A Formula SAE design study linking bar torsional stiffness, material choice, and how the assembly can be built and tested.">
+  <meta name="description" content="A five-position Formula SAE anti-roll bar that reduced mass by 74% year over year and gave the team a 10% tuning range in lateral load transfer distribution.">
   <title>Titanium Anti-Roll Bar | Rishon Baiju</title>
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/site.js" defer></script>
@@ -25,9 +25,9 @@
     <div class="case-hero">
       <div class="wrap">
         <a class="breadcrumb" href="index.html#projects"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6"/></svg> All projects</a>
-        <p class="eyebrow mono">Design &amp; Manufacturing</p>
+        <p class="eyebrow mono">Carnegie Mellon Racing · Anti-Roll Bar System Lead</p>
         <h1>Titanium Anti-Roll Bar</h1>
-        <p class="case-summary">A Formula SAE design study linking bar torsional stiffness, material choice, and how the assembly can be built and tested.</p>
+        <p class="case-summary">A five-position Formula SAE anti-roll bar that reduced mass by 74% year over year and gave the team a 10% tuning range in lateral load transfer distribution.</p>
         <ul class="disciplines" aria-label="Project disciplines"><li>Mechanical design</li><li>Materials</li><li>Manufacturing</li></ul>
       </div>
     </div>
@@ -37,72 +37,59 @@
         <ul><li><a href="#design-brief">Design brief</a></li><li><a href="#sizing-and-manufacture">Sizing and manufacture</a></li><li><a href="#validation-and-results">Validation and results</a></li></ul>
       </nav>
       <article>
-        <!-- Add a short summary of your personal contribution near the cover. -->
         <div class="case-cover">
-            <figure class="case-figure">
-
-        <div class="media is-bar">
-          <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Anti-roll bar assembly</span></div>
-          <img src="assets/images/bar-cover.png" alt="Anti-roll bar assembly" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
+          <figure class="case-figure">
+            <div class="media is-bar has-photo">
+              <img src="assets/images/bar-cover.png" alt="Assembled anti-roll bar in CAD with paired lever arms at both ends" loading="lazy" decoding="async" width="1589" height="884">
+            </div>
+            <figcaption>Assembled CAD model showing the torsion tube and adjustable lever arms.</figcaption>
+          </figure>
         </div>
-              <figcaption>Anti-roll bar assembly</figcaption>
-            </figure></div>
 
-          <section class="case-section" id="design-brief">
-            <h2>Design brief</h2>
-            <p>An anti-roll bar couples left and right suspension motion to add roll stiffness. Its geometry and motion ratio determine how bar stiffness translates into stiffness at the wheels. The assembly also has to fit within the chassis and accommodate suspension travel.</p>
-            <div class="figure-grid">
+        <section class="case-section" id="design-brief">
+          <h2>Design brief</h2>
+          <p>An anti-roll bar couples left and right suspension motion to add roll stiffness. I designed a U-style bar that fit the Formula SAE chassis and used five drop-link pickup positions to adjust the effective lever arm.</p>
+          <div class="figure-grid">
             <figure class="case-figure">
+              <div class="media is-bar has-photo">
+                <img src="assets/images/bar-packaging.png" alt="Exploded view of the anti-roll bar with tube sections, sleeves and levers separated" loading="lazy" decoding="async" width="1532" height="880">
+              </div>
+              <figcaption>Exploded CAD view of the tube sections, sleeves, and lever-arm hardware.</figcaption>
+            </figure>
+          </div>
+        </section>
 
-        <div class="media is-bar">
-          <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Chassis packaging and interfaces</span></div>
-          <img src="assets/images/bar-packaging.png" alt="Chassis packaging and interfaces" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
-        </div>
-              <figcaption>Chassis packaging and interfaces</figcaption>
-            </figure></div>
-          </section>
-          <section class="case-section" id="sizing-and-manufacture">
-            <h2>Sizing and manufacture</h2>
-            <p>For a torsion member, shear modulus, section geometry, and effective length determine the torsional rate. Comparing titanium with alternative materials brings part mass, available stock, load transfer at the interfaces, and achievable manufacturing tolerances into the decision.</p>
-            <div class="figure-grid">
+        <section class="case-section" id="sizing-and-manufacture">
+          <h2>Sizing and manufacture</h2>
+          <p>Shear modulus, section geometry, and effective length determine the tube’s torsional rate. I used hand calculations to estimate tube twist and shear stress, then compared the predicted roll stiffness contribution across the five lever positions. Instron testing supported the switch to titanium.</p>
+          <div class="figure-grid bar-sizing-figures">
             <figure class="case-figure">
-
-        <div class="media is-bar">
-          <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Torsion sizing and material tradeoffs</span></div>
-          <img src="assets/images/bar-sizing.png" alt="Torsion sizing and material tradeoffs" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
-        </div>
-              <figcaption>Torsion sizing and material tradeoffs</figcaption>
+              <div class="media is-bar has-photo">
+                <img src="assets/images/bar-sizing.png" alt="Sizing worksheet showing calculated twist, shear stress, and stiffness across five lever positions" loading="lazy" decoding="async" width="921" height="654">
+              </div>
+              <figcaption>Sizing worksheet for bar twist, shear stress, and the predicted stiffness contribution at each of the five settings. <a href="assets/images/bar-sizing.png" aria-label="Open the full-size anti-roll bar sizing worksheet">Open full size</a>.</figcaption>
             </figure>
             <figure class="case-figure">
-
-        <div class="media is-bar">
-          <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Manufacturing process</span></div>
-          <img src="assets/images/bar-fabrication.png" alt="Manufacturing process" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
-        </div>
-              <figcaption>Manufacturing process</figcaption>
-            </figure></div>
-          </section>
-          <section class="case-section" id="validation-and-results">
-            <h2>Validation and results</h2>
-            <p>A torque–angle test can check the effective rate of the assembled bar. Measuring at the lever arm helps capture compliance from the end connections and supports that a bar-only calculation can miss.</p>
-            <div class="figure-grid">
-            <figure class="case-figure">
-
-        <div class="media is-bar">
-          <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Manufactured hardware</span></div>
-          <img src="assets/images/bar-hardware.png" alt="Manufactured hardware" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
-        </div>
-              <figcaption>Manufactured hardware</figcaption>
+              <div class="media is-bar has-photo">
+                <img src="assets/images/bar-fabrication.webp" alt="Welding torch in use during fabrication of the anti-roll bar" loading="lazy" decoding="async" width="1500" height="1999">
+              </div>
+              <figcaption>Welding during fabrication.</figcaption>
             </figure>
-            <figure class="case-figure">
+          </div>
+        </section>
 
-        <div class="media is-bar">
-          <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Torque–angle validation plot</span></div>
-          <img src="assets/images/bar-validation.png" alt="Torque–angle validation plot" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
-        </div>
-              <figcaption>Torque–angle validation plot</figcaption>
-            </figure></div>
-          </section>
+        <section class="case-section" id="validation-and-results">
+          <h2>Validation and results</h2>
+          <p>I used a dial indicator to measure displacement at the lever arm and determine the bar’s angular deflection under load. The test validated the assembled bar’s torsional stiffness.</p>
+          <div class="figure-grid">
+            <figure class="case-figure">
+              <div class="media is-bar has-photo">
+                <img src="assets/images/bar-validation.webp" alt="Dial indicator contacting the anti-roll bar lever on the chassis" loading="lazy" decoding="async" width="1999" height="1500">
+              </div>
+              <figcaption>On-chassis setup with a dial indicator positioned at the lever arm for stiffness validation.</figcaption>
+            </figure>
+          </div>
+        </section>
       </article>
     </div>
     <nav class="project-next" aria-label="Next case study">

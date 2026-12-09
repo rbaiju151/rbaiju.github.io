@@ -9,13 +9,13 @@ Open `index.html` in a browser, or run `python3 -m http.server 3000` in this fol
 
 ## Add your images
 
-There are 33 labeled image slots in `assets/images/`. Each is a small transparent PNG. Replace it with your image using the same filename. The new image will appear wherever that slot is used. If your image is a JPG, WebP, or GIF, save it as that format and change the corresponding `src` in the HTML. Update the `alt` text and case-study caption to describe the actual image.
+Case-study images live in `assets/images/`. Unfilled slots contain a small transparent PNG. Replace a placeholder with your image using the same filename. The new image will appear wherever that slot is used. If your image is a JPG, WebP, or GIF, save it as that format and change the corresponding `src` in the HTML. Update the `alt` text and case-study caption to describe the actual image.
 
 | Page | Image filenames inside `assets/images/` |
 | --- | --- |
 | Home banner | `hero.png` is a generated concept image. Replace it with a wide photo, ideally with the subject on the right. |
 | Suspension | `suspension-cover.png`, `suspension-kinematics.png`, `suspension-joint-fatigue.png`, `suspension-drilling-jig.png`, `suspension-baseline.png`, `suspension-loads.png`, `suspension-iterations.png`, `suspension-fea.png`, `suspension-results.png`, `suspension-convergence.png` |
-| Anti-roll bar | `bar-cover.png`, `bar-packaging.png`, `bar-sizing.png`, `bar-fabrication.png`, `bar-hardware.png`, `bar-validation.png` |
+| Anti-roll bar | `bar-cover.png`, `bar-packaging.png`, `bar-sizing.png`, `bar-fabrication.webp`, `bar-validation.webp` |
 | Vehicle dynamics | `dynamics-cover.png`, `dynamics-test.png`, `dynamics-signals.png`, `dynamics-model.png`, `dynamics-comparison.png`, `dynamics-validation.png` |
 | CarMaker automation | `automation-cover.png`, `automation-scenario.png`, `automation-workflow.png`, `automation-batch.png`, `automation-results.png`, `automation-validation.png` |
 | Milwaukee Tool internship | `milwaukee-cover.png`, `milwaukee-failure-analysis.png`, `milwaukee-simulation.png`, `milwaukee-validation.png`, `milwaukee-workflow.png` |
