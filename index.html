@@ -42,10 +42,22 @@
             <button type="button" data-filter="simulation" aria-pressed="false">Simulation</button>
             <button type="button" data-filter="internships" aria-pressed="false">Internships</button>
           </div>
-          <span class="project-count mono" data-project-count role="status">5 projects</span>
+          <span class="project-count mono" data-project-count role="status">3 projects</span>
         </div>
         <div class="project-grid">
-
+          <article class="project-card" data-disciplines="simulation internships">
+            <a class="card-link" href="milwaukee.html" aria-labelledby="title-milwaukee">
+              <div class="media is-milwaukee has-photo">
+                <img src="assets/images/milwaukee-logo.jpg" alt="" decoding="async" width="738" height="414">
+              </div>
+              <div class="card-content">
+                <span class="mono category">Internship · Battery Development</span>
+                <h3 id="title-milwaukee">Milwaukee Tool Internship</h3>
+                <p>Ansys Rocky fluid-flow modeling and hardware validation for the M18 HIGH OUTPUT CP3.0 battery platform.</p>
+                <span class="card-arrow" aria-hidden="true"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></svg></span>
+              </div>
+            </a>
+          </article>
           <article class="project-card" data-disciplines="design">
             <a class="card-link" href="suspension.html" aria-labelledby="title-suspension">
 
@@ -74,50 +86,38 @@
               </div>
             </a>
           </article>
-          <article class="project-card" data-disciplines="dynamics simulation">
-            <a class="card-link" href="dynamics.html" aria-labelledby="title-dynamics">
+          <template id="unlisted-project-cards">
+            <article class="project-card" data-disciplines="dynamics simulation">
+              <a class="card-link" href="dynamics.html" aria-labelledby="title-dynamics">
 
-        <div class="media is-dynamics">
-          <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Telemetry or handling plot</span></div>
-          <img src="assets/images/dynamics-cover.png" alt="Telemetry or handling plot" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
-        </div>
-              <div class="card-content">
-                <span class="mono category">Data &amp; Vehicle Dynamics</span>
-                <h3 id="title-dynamics">Vehicle Dynamics Development</h3>
-                <p>Connecting handling behavior to test data and vehicle models so setup changes can be evaluated on comparable runs.</p>
-                <span class="card-arrow" aria-hidden="true"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></svg></span>
-              </div>
-            </a>
-          </article>
-          <article class="project-card" data-disciplines="simulation">
-            <a class="card-link" href="automation.html" aria-labelledby="title-automation">
+          <div class="media is-dynamics">
+            <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Telemetry or handling plot</span></div>
+            <img src="assets/images/dynamics-cover.png" alt="Telemetry or handling plot" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
+          </div>
+                <div class="card-content">
+                  <span class="mono category">Data &amp; Vehicle Dynamics</span>
+                  <h3 id="title-dynamics">Vehicle Dynamics Development</h3>
+                  <p>Connecting handling behavior to test data and vehicle models so setup changes can be evaluated on comparable runs.</p>
+                  <span class="card-arrow" aria-hidden="true"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></svg></span>
+                </div>
+              </a>
+            </article>
+            <article class="project-card" data-disciplines="simulation">
+              <a class="card-link" href="automation.html" aria-labelledby="title-automation">
 
-        <div class="media is-automation">
-          <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">CarMaker simulation screenshot</span></div>
-          <img src="assets/images/automation-cover.png" alt="CarMaker simulation screenshot" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
-        </div>
-              <div class="card-content">
-                <span class="mono category">Simulation &amp; Python</span>
-                <h3 id="title-automation">CarMaker Simulation Automation</h3>
-                <p>A Python workflow for running repeatable CarMaker scenarios and comparing outputs across simulation configurations.</p>
-                <span class="card-arrow" aria-hidden="true"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></svg></span>
-              </div>
-            </a>
-          </article>
-          <article class="project-card" data-disciplines="simulation internships">
-            <a class="card-link" href="milwaukee.html" aria-labelledby="title-milwaukee">
-              <div class="media is-milwaukee">
-                <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Internship photo</span></div>
-                <img src="assets/images/milwaukee-cover.png" alt="Internship photo" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
-              </div>
-              <div class="card-content">
-                <span class="mono category">Internship · Battery Development</span>
-                <h3 id="title-milwaukee">Milwaukee Tool Internship</h3>
-                <p>Battery new product development using corrosion failure analysis, fluid-flow simulation, hardware validation, and Python automation.</p>
-                <span class="card-arrow" aria-hidden="true"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></svg></span>
-              </div>
-            </a>
-          </article>
+          <div class="media is-automation">
+            <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">CarMaker simulation screenshot</span></div>
+            <img src="assets/images/automation-cover.png" alt="CarMaker simulation screenshot" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
+          </div>
+                <div class="card-content">
+                  <span class="mono category">Simulation &amp; Python</span>
+                  <h3 id="title-automation">CarMaker Simulation Automation</h3>
+                  <p>A Python workflow for running repeatable CarMaker scenarios and comparing outputs across simulation configurations.</p>
+                  <span class="card-arrow" aria-hidden="true"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></svg></span>
+                </div>
+              </a>
+            </article>
+          </template>
         </div>
       </div>
     </section>

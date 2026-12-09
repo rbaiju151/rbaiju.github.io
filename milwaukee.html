@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Battery new product development using corrosion failure analysis, fluid-flow simulation, hardware validation, and Python automation.">
+  <meta name="description" content="Battery new product development on the M18 REDLITHIUM HIGH OUTPUT CP3.0 platform, with a focus on Ansys Rocky modeling and hardware validation.">
   <title>Milwaukee Tool Internship | Rishon Baiju</title>
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/site.js" defer></script>
@@ -27,14 +27,18 @@
         <a class="breadcrumb" href="index.html#projects"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6"/></svg> All projects</a>
         <p class="eyebrow mono">Mechanical Engineering Intern · June–August 2026</p>
         <h1>Milwaukee Tool Internship</h1>
-        <p class="case-summary">Battery new product development using corrosion failure analysis, fluid-flow simulation, hardware validation, and Python automation.</p>
+        <p class="case-summary">Battery new product development on the M18 REDLITHIUM HIGH OUTPUT CP3.0 platform, with a focus on Ansys Rocky modeling and hardware validation.</p>
         <ul class="disciplines" aria-label="Project disciplines"><li>Battery development</li><li>Ansys Rocky SPH</li><li>Hardware validation</li><li>Python</li></ul>
       </div>
     </div>
     <div class="wrap case-layout">
       <nav class="case-nav" aria-label="On this page">
         <p class="mono">On this page</p>
-        <ul><li><a href="#failure-analysis">Corrosion failure analysis</a></li><li><a href="#simulation-and-validation">Fluid-flow modeling and validation</a></li><li><a href="#workflow-automation">Python workflow automation</a></li></ul>
+        <ul>
+          <li><a href="#simulation-and-validation">Ansys Rocky modeling and testing</a></li>
+          <li><a href="#failure-analysis">Corrosion failure analysis</a></li>
+          <li><a href="#workflow-automation">Python workflow automation</a></li>
+        </ul>
       </nav>
       <article>
         <dl class="case-metrics">
@@ -42,63 +46,40 @@
           <div><dt>Model error vs. hardware</dt><dd>Within 4%</dd></div>
           <div><dt>Design reviews led</dt><dd>3</dd></div>
         </dl>
-        <div class="case-cover">
-          <figure class="case-figure">
-            <div class="media is-milwaukee">
-              <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Internship photo</span></div>
-              <img src="assets/images/milwaukee-cover.png" alt="Internship photo" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
+
+        <p class="case-disclosure">Company confidentiality limits which lab photos, internal models, and test data I can share. The visuals here show the public battery platform and an illustrative Rocky example.</p>
+
+        <section class="case-section" id="simulation-and-validation">
+          <h2>Ansys Rocky modeling and testing</h2>
+          <p>I built a fluid-flow model in Ansys Rocky to study how saltwater could move through the battery pack and reach the busbars. The model used smoothed particle hydrodynamics (SPH), which represents liquid as moving particles. This let me evaluate flow paths in the pack geometry and use the results to inform design revisions.</p>
+          <figure class="case-figure rocky-figure">
+            <div class="media is-milwaukee has-photo">
+              <img src="assets/images/milwaukee-rocky-example.jpg" alt="Illustrative Ansys Rocky simulation showing colored particles flowing inside a tube" loading="lazy" decoding="async" width="738" height="336">
             </div>
-            <figcaption>Internship photo</figcaption>
+            <figcaption>Illustrative Ansys Rocky example showing particle-based flow in a tube.</figcaption>
           </figure>
-        </div>
+          <section class="case-subsection" aria-labelledby="hardware-validation">
+            <h3 id="hardware-validation">Hardware validation</h3>
+            <p>I compared the model predictions with hardware test measurements. The predictions agreed with the measurements to within 4% across all cases tested, giving the team enough confidence to use the model earlier in the design cycle. This helped advance battery development by 2.5 weeks.</p>
+          </section>
+        </section>
 
         <section class="case-section" id="failure-analysis">
           <h2>Corrosion failure analysis</h2>
-          <p>I investigated saltwater corrosion failures in battery busbars and combined the findings with simulation to guide design revisions. The resulting busbar revisions were adopted in production.</p>
-          <div class="figure-grid">
+          <div class="case-supporting">
+            <p>I investigated saltwater corrosion failures in battery busbars. Combining that work with the simulation informed busbar revisions that were adopted in production.</p>
             <figure class="case-figure">
-              <div class="media is-milwaukee">
-                <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Corrosion analysis overview</span></div>
-                <img src="assets/images/milwaukee-failure-analysis.png" alt="Corrosion analysis overview" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
+              <div class="media is-milwaukee has-photo">
+                <img src="assets/images/milwaukee-m18-cp30.jpg" alt="Two Milwaukee M18 REDLITHIUM HIGH OUTPUT CP3.0 battery packs" loading="lazy" decoding="async" width="554" height="554">
               </div>
-              <figcaption>Corrosion analysis overview</figcaption>
-            </figure>
-          </div>
-        </section>
-
-        <section class="case-section" id="simulation-and-validation">
-          <h2>Fluid-flow modeling and validation</h2>
-          <p>I built a fluid-flow model using smoothed particle hydrodynamics (SPH) in Ansys Rocky. I compared the predictions with hardware test data, and the model was within 4% error across all cases tested. The model helped advance battery development by 2.5 weeks by informing design decisions earlier.</p>
-          <div class="figure-grid">
-            <figure class="case-figure">
-              <div class="media is-milwaukee">
-                <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Ansys Rocky flow visualization</span></div>
-                <img src="assets/images/milwaukee-simulation.png" alt="Ansys Rocky flow visualization" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
-              </div>
-              <figcaption>Ansys Rocky flow visualization</figcaption>
-            </figure>
-            <figure class="case-figure">
-              <div class="media is-milwaukee">
-                <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Simulation and hardware comparison</span></div>
-                <img src="assets/images/milwaukee-validation.png" alt="Simulation and hardware comparison" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
-              </div>
-              <figcaption>Simulation and hardware comparison</figcaption>
+              <figcaption>M18 HIGH OUTPUT CP3.0, the primary platform I worked on.</figcaption>
             </figure>
           </div>
         </section>
 
         <section class="case-section" id="workflow-automation">
           <h2>Python workflow automation</h2>
-          <p>I built a graphical Python tool that automated the complete simulation workflow, eliminating manual pre- and post-processing. I led three design reviews with the team and senior leadership to refine the tool and identify where other teams could use it.</p>
-          <div class="figure-grid">
-            <figure class="case-figure">
-              <div class="media is-milwaukee">
-                <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Python simulation workflow</span></div>
-                <img src="assets/images/milwaukee-workflow.png" alt="Python simulation workflow" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
-              </div>
-              <figcaption>Python simulation workflow</figcaption>
-            </figure>
-          </div>
+          <p>I built a graphical Python tool that automated the simulation workflow, including pre- and post-processing. I led three design reviews to refine the tool and identify where other teams could use it.</p>
         </section>
       </article>
     </div>

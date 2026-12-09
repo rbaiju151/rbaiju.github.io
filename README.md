@@ -17,11 +17,13 @@ Case-study images live in `assets/images/`. Unfilled slots contain a small trans
 | Anti-roll bar | `bar-assembly.png`, `bar-packaging.png`, `bar-sizing.png`, `bar-fabrication.webp`, `bar-fea.png`, `bar-validation.webp` |
 | Vehicle dynamics | `dynamics-cover.png`, `dynamics-test.png`, `dynamics-signals.png`, `dynamics-model.png`, `dynamics-comparison.png`, `dynamics-validation.png` |
 | CarMaker automation | `automation-cover.png`, `automation-scenario.png`, `automation-workflow.png`, `automation-batch.png`, `automation-results.png`, `automation-validation.png` |
-| Milwaukee Tool internship | `milwaukee-cover.png`, `milwaukee-failure-analysis.png`, `milwaukee-simulation.png`, `milwaukee-validation.png`, `milwaukee-workflow.png` |
+| Milwaukee Tool internship | `milwaukee-logo.jpg` (homepage cover), `milwaukee-rocky-example.jpg`, `milwaukee-m18-cp30.jpg` |
 
 The home grid displays project covers in a wide frame. Case-study frames show the full image, so plots and CAD annotations will stay in view.
 
 ## Personalize the content
+
+Vehicle Dynamics Development and CarMaker Simulation Automation are temporarily unlisted. Their cards are inside the `unlisted-project-cards` template in `index.html`. Move the cards back into the active grid and update the project count to relist them.
 
 - Edit the About section in `index.html` to update your bio.
 - To update your résumé, edit `resume.html` and replace `assets/Baiju_Rishon_Resume.pdf` with the new version.

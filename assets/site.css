@@ -83,7 +83,8 @@ p { text-wrap: pretty; }
 .media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .card-link .media { aspect-ratio: 2.12; }
 .card-link .media img { object-fit: cover; }
-.card-link .media:is(.is-bar, .is-suspension) img { object-fit: contain; }
+.card-link .media:is(.is-bar, .is-suspension, .is-milwaukee) img { object-fit: contain; }
+.card-link .media.is-milwaukee.has-photo { background: #ed0628; }
 .media.is-bar { --plate: #e8ebe7; --grid: #4058481a; --photo-ink: #475d4e; }
 .media.is-dynamics { --plate: #e5eaf0; --grid: #4664841b; --photo-ink: #4d6175; }
 .media.is-automation { --plate: #eee7e2; --grid: #855c481a; --photo-ink: #705345; }
@@ -132,6 +133,7 @@ p { text-wrap: pretty; }
 .case-metrics div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 3px; padding: 16px 18px; background: var(--white); }
 .case-metrics dt { color: var(--muted); font-size: .81rem; line-height: 1.35; }
 .case-metrics dd { margin: 0; color: var(--accent-dark); font-size: clamp(1.1rem, 3vw, 1.85rem); font-weight: 740; letter-spacing: -.04em; line-height: 1.1; }
+.case-disclosure { max-width: 73ch; margin-bottom: 30px; padding-inline-start: 13px; border-inline-start: 2px solid var(--accent); color: var(--muted); font-size: .9rem; }
 .resume-hero .cta { margin-top: 5px; }
 .resume-content { color: #4d4b43; }
 .resume-content :is(h2, h3, h4) { color: var(--ink); }
@@ -155,8 +157,10 @@ p { text-wrap: pretty; }
 .figure-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 15px; margin-top: 21px; }
 .figure-grid:has(> :only-child) { grid-template-columns: minmax(0, 1fr); }
 .figure-stack { grid-template-columns: minmax(0, 1fr); }
-.case-figure .media:is(.is-bar, .is-suspension) { aspect-ratio: auto; }
-.case-figure .media:is(.is-bar, .is-suspension) img { position: static; height: auto; }
+.case-figure .media:is(.is-bar, .is-suspension, .is-milwaukee) { aspect-ratio: auto; }
+.case-figure .media:is(.is-bar, .is-suspension, .is-milwaukee) img { position: static; height: auto; }
+.rocky-figure { max-width: 738px; margin-top: 20px; }
+.case-supporting { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 180px); gap: 16px 25px; align-items: start; }
 .bar-sizing-figures { grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr); }
 .fea-figure { max-width: 680px; }
 .project-next { background: #efede7; border-top: 1px solid var(--line); padding: 29px 0 32px; }
@@ -203,6 +207,8 @@ p { text-wrap: pretty; }
   .case-layout { padding-block: 29px 55px; }
   .case-metrics div { padding: 11px 9px; }
   .case-metrics dt { font-size: .73rem; }
+  .case-supporting { grid-template-columns: minmax(0, 1fr); }
+  .case-supporting .case-figure { max-width: 180px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
