@@ -1,5 +1,4 @@
-# rbaiju.github.io
-Engineering Portfolio
+# Engineering Portfolio
 
 A static portfolio with a home page, five case studies, and a résumé page. GitHub Pages can serve these files directly.
 
@@ -14,7 +13,7 @@ Case-study images live in `assets/images/`. Unfilled slots contain a small trans
 | Page | Image filenames inside `assets/images/` |
 | --- | --- |
 | Home banner | `hero.png` is a generated concept image. Replace it with a wide photo, ideally with the subject on the right. |
-| Suspension | `suspension-cover.png`, `suspension-kinematics.png`, `suspension-joint-fatigue.png`, `suspension-drilling-jig.png`, `suspension-baseline.png`, `suspension-loads.png`, `suspension-iterations.png`, `suspension-fea.png`, `suspension-results.png`, `suspension-convergence.png` |
+| Suspension | `suspension-skidpad-settling.png`, `suspension-damper-response.png`, `suspension-assembly.png`, `suspension-clearance-study.png`, `suspension-bellcrank-fea.png`, `suspension-tab-fea.png`, `suspension-lathe-parts.jpg`, `suspension-cnc-bellcranks.jpg`, `suspension-monocoque-scan.png`, `suspension-track-mmd.png` |
 | Anti-roll bar | `bar-assembly.png`, `bar-packaging.png`, `bar-sizing.png`, `bar-fabrication.webp`, `bar-fea.png`, `bar-validation.webp` |
 | Vehicle dynamics | `dynamics-cover.png`, `dynamics-test.png`, `dynamics-signals.png`, `dynamics-model.png`, `dynamics-comparison.png`, `dynamics-validation.png` |
 | CarMaker automation | `automation-cover.png`, `automation-scenario.png`, `automation-workflow.png`, `automation-batch.png`, `automation-results.png`, `automation-validation.png` |
@@ -31,4 +30,4 @@ Cover images appear on both the home page and the case-study page. The home grid
 
 ## GitHub Pages
 
-In **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/ (root)**, and save. The portfolio’s address for this repository is [rbaiju151.github.io/rbaiju.github.io/](https://rbaiju151.github.io/rbaiju.github.io/).
+In **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/ (root)**, and save. The portfolio’s address for this repository is [rbaiju151.github.io/rbaiju.portfolio/](https://rbaiju151.github.io/rbaiju.portfolio/).

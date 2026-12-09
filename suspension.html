@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Leading the design, manufacturing, and testing of Carnegie Mellon Racing’s double A-arm Formula SAE suspension.">
+  <meta name="description" content="As suspension captain, I lead a five-engineer team through the design, manufacturing, and testing of Carnegie Mellon Racing’s double A-arm Formula SAE suspension.">
   <title>Suspension Design | Rishon Baiju</title>
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/site.js" defer></script>
@@ -27,128 +27,115 @@
         <a class="breadcrumb" href="index.html#projects"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6"/></svg> All projects</a>
         <p class="eyebrow mono">Formula SAE · Carnegie Mellon Racing</p>
         <h1>Suspension Design</h1>
-        <p class="case-summary">Leading the design, manufacturing, and testing of Carnegie Mellon Racing’s double A-arm Formula SAE suspension.</p>
-        <ul class="disciplines" aria-label="Project disciplines"><li>Suspension Captain</li><li>Suspension kinematics</li><li>Finite element analysis</li></ul>
+        <p class="case-summary">As suspension captain, I lead a five-engineer team through the design, manufacturing, and testing of Carnegie Mellon Racing’s double A-arm Formula SAE suspension.</p>
+        <ul class="disciplines" aria-label="Project disciplines"><li>Suspension Captain</li><li>Vehicle dynamics</li><li>Mechanical design</li><li>Structural analysis</li></ul>
       </div>
     </div>
     <div class="wrap case-layout">
       <nav class="case-nav" aria-label="On this page">
         <p class="mono">On this page</p>
-        <ul><li><a href="#system-design">System design and kinematics</a></li><li><a href="#mounting-tab-optimization">Mounting tab optimization</a></li><li><a href="#joint-fatigue-and-manufacturing">Joint fatigue and manufacturing</a></li></ul>
+        <ul>
+          <li><a href="#system-design">Kinematics design and vehicle dynamics</a></li>
+          <li><a href="#cad-and-3d-modeling">CAD and 3D modeling</a></li>
+          <li><a href="#structural-analysis">FEA and structural analysis</a></li>
+          <li><a href="#manufacturing-and-machining">Manufacturing and machining</a></li>
+          <li><a href="#testing-and-validation">Testing and validation</a></li>
+        </ul>
       </nav>
       <article>
-        <div class="case-cover">
-          <figure class="case-figure">
-
-            <div class="media is-suspension">
-              <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Suspension CAD render</span></div>
-              <img src="assets/images/suspension-cover.png" alt="Suspension CAD render" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
-            </div>
-            <figcaption>Suspension CAD render</figcaption>
-          </figure>
-        </div>
-
         <section class="case-section" id="system-design">
-          <h2>System design and kinematics</h2>
-          <p>As suspension captain, I lead a five-engineer team through design, manufacturing, and testing. We use suspension kinematics and CAD to define the geometry, then evaluate how the components respond to dynamic load cases with finite element analysis.</p>
-          <div class="figure-grid">
+          <h2>Kinematics design and vehicle dynamics</h2>
+          <p>We use OptK to evaluate suspension geometry and IPG CarMaker to study how changes affect the car’s response. We also build custom Python and MATLAB simulations to check kinematic behavior and investigate transients such as pitch and load transfer.</p>
+          <div class="figure-grid figure-stack">
             <figure class="case-figure">
-              <div class="media is-suspension">
-                <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Suspension kinematics</span></div>
-                <img src="assets/images/suspension-kinematics.png" alt="Suspension kinematics" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
+              <div class="media is-suspension has-photo">
+                <img src="assets/images/suspension-skidpad-settling.png" alt="Three plots of total, rear, and front axle load transfer during skidpad turn-in" loading="lazy" decoding="async" width="1999" height="636">
               </div>
-              <figcaption>Suspension kinematics</figcaption>
+              <figcaption>Skidpad turn-in response, averaged across runs and normalized to steady-state load transfer. <a href="assets/images/suspension-skidpad-settling.png" aria-label="Open the full-size skidpad load transfer plot">Open full size</a>.</figcaption>
+            </figure>
+            <figure class="case-figure">
+              <div class="media is-suspension has-photo">
+                <img src="assets/images/suspension-damper-response.png" alt="Damper displacement and velocity traces for all four corners over time" loading="lazy" decoding="async" width="1224" height="860">
+              </div>
+              <figcaption>Damper displacement and velocity traces showing rear compression and front extension during a pitch transient. <a href="assets/images/suspension-damper-response.png" aria-label="Open the full-size damper response plot">Open full size</a>.</figcaption>
             </figure>
           </div>
         </section>
 
-        <section class="case-section" id="mounting-tab-optimization">
-          <h2>Mounting tab optimization</h2>
-          <section class="case-subsection" id="design-brief">
-            <h3>Design brief</h3>
-            <p>The mounting tab transfers suspension loads into the Formula SAE chassis. A geometry change has to fit the chassis interface, preserve fastener access and clearance, and account for the higher design loads.</p>
-            <div class="figure-grid">
-              <figure class="case-figure">
-
-                <div class="media is-suspension">
-                  <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Baseline geometry</span></div>
-                  <img src="assets/images/suspension-baseline.png" alt="Baseline geometry" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
-                </div>
-                <figcaption>Baseline geometry</figcaption>
-              </figure>
-              <figure class="case-figure">
-
-                <div class="media is-suspension">
-                  <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Load cases and constraints</span></div>
-                  <img src="assets/images/suspension-loads.png" alt="Load cases and constraints" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
-                </div>
-                <figcaption>Load cases and constraints</figcaption>
-              </figure>
-            </div>
-          </section>
-          <section class="case-subsection" id="geometry-and-analysis">
-            <h3>Geometry and analysis</h3>
-            <p>Tabs can look similar in CAD while sending load into the chassis along different paths. The comparison focuses on how material placement, fastener-hole geometry, and fillet radii affect mass and local stress under a common set of load cases.</p>
-            <div class="figure-grid">
-              <figure class="case-figure">
-
-                <div class="media is-suspension">
-                  <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Geometry iterations</span></div>
-                  <img src="assets/images/suspension-iterations.png" alt="Geometry iterations" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
-                </div>
-                <figcaption>Geometry iterations</figcaption>
-              </figure>
-              <figure class="case-figure">
-
-                <div class="media is-suspension">
-                  <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">FEA stress contour</span></div>
-                  <img src="assets/images/suspension-fea.png" alt="FEA stress contour" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
-                </div>
-                <figcaption>FEA stress contour</figcaption>
-              </figure>
-            </div>
-          </section>
-          <section class="case-subsection" id="validation-and-results">
-            <h3>Validation and results</h3>
-            <p>Mass, stress, and displacement are the core comparison metrics. The interpretation depends on mesh sensitivity near the peak stress and on how closely the model’s boundary conditions represent the load path through the chassis.</p>
-            <div class="figure-grid">
-              <figure class="case-figure">
-
-                <div class="media is-suspension">
-                  <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Baseline and revised design comparison</span></div>
-                  <img src="assets/images/suspension-results.png" alt="Baseline and revised design comparison" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
-                </div>
-                <figcaption>Baseline and revised design comparison</figcaption>
-              </figure>
-              <figure class="case-figure">
-
-                <div class="media is-suspension">
-                  <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Mesh convergence or test comparison</span></div>
-                  <img src="assets/images/suspension-convergence.png" alt="Mesh convergence or test comparison" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
-                </div>
-                <figcaption>Mesh convergence or test comparison</figcaption>
-              </figure>
-            </div>
-          </section>
-        </section>
-
-        <section class="case-section" id="joint-fatigue-and-manufacturing">
-          <h2>Joint fatigue and manufacturing</h2>
-          <p>I characterized fatigue in aluminum-to-composite joints and specified epoxy inserts to address cyclic failure. For assembly, I designed 3D-printed drilling jigs that conform to non-planar chassis surfaces and preserve the mounting-hole spacing.</p>
+        <section class="case-section" id="cad-and-3d-modeling">
+          <h2>CAD and 3D modeling</h2>
+          <p>I use the full suspension assembly to review how components fit together. A dynamic clearance study uses CAD configurations to check for interference as the suspension moves through its travel, while there’s still time to change the geometry before machining.</p>
           <div class="figure-grid">
             <figure class="case-figure">
-              <div class="media is-suspension">
-                <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Joint fatigue test or results</span></div>
-                <img src="assets/images/suspension-joint-fatigue.png" alt="Joint fatigue test or results" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
+              <div class="media is-suspension has-photo">
+                <img src="assets/images/suspension-assembly.png" alt="Full double A-arm suspension model showing the front and rear assemblies" loading="lazy" decoding="async" width="1606" height="951">
               </div>
-              <figcaption>Joint fatigue test or results</figcaption>
+              <figcaption>Full suspension model showing the front and rear assemblies and their linkages.</figcaption>
             </figure>
             <figure class="case-figure">
-              <div class="media is-suspension">
-                <div class="placeholder"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span class="mono">Chassis drilling jig</span></div>
-                <img src="assets/images/suspension-drilling-jig.png" alt="Chassis drilling jig" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900">
+              <div class="media is-suspension has-photo">
+                <img src="assets/images/suspension-clearance-study.png" alt="Wheel and suspension assemblies arranged for a clearance check in CAD" loading="lazy" decoding="async" width="891" height="407">
               </div>
-              <figcaption>Chassis drilling jig</figcaption>
+              <figcaption>Dynamic clearance study using CAD configurations to check packaging through suspension travel. <a href="assets/images/suspension-clearance-study.png" aria-label="Open the full-size clearance study image">Open full size</a>.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="case-section" id="structural-analysis">
+          <h2>FEA and structural analysis</h2>
+          <p>I used hand calculations to check the loads for a multibody bellcrank model. The finite element analysis (FEA) setup included nonlinear supports to represent how the connected parts carry load.</p>
+          <p id="mounting-tab-optimization">For the mounting tab, I iterated on parametric CAD geometry and checked mesh convergence before comparing stress across designs. The goal was to reduce mass while preserving chassis fit and fastener access.</p>
+          <p>I also characterized fatigue in aluminum-to-composite joints and specified epoxy inserts to address cyclic loading.</p>
+          <div class="figure-grid">
+            <figure class="case-figure">
+              <div class="media is-suspension has-photo">
+                <img src="assets/images/suspension-bellcrank-fea.png" alt="Bellcrank and connected linkage in a finite element model with loads and supports marked" loading="lazy" decoding="async" width="1096" height="452">
+              </div>
+              <figcaption>Multibody bellcrank setup showing applied loads and boundary conditions, including a compression-only support. <a href="assets/images/suspension-bellcrank-fea.png" aria-label="Open the full-size bellcrank FEA setup">Open full size</a>.</figcaption>
+            </figure>
+            <figure class="case-figure">
+              <div class="media is-suspension has-photo">
+                <img src="assets/images/suspension-tab-fea.png" alt="Meshed mounting tab with an equivalent von Mises stress contour" loading="lazy" decoding="async" width="806" height="496">
+              </div>
+              <figcaption>Equivalent stress contour for the optimized mounting tab. <a href="assets/images/suspension-tab-fea.png" aria-label="Open the full-size mounting tab stress contour">Open full size</a>.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="case-section" id="manufacturing-and-machining">
+          <h2>Manufacturing and machining</h2>
+          <p>We machined the tubes and inserts on a manual lathe and prepared them for welding in a jig. For the bellcranks, we programmed the CAM toolpaths and CNC-milled the parts. I also designed 3D-printed drilling jigs that conform to non-planar chassis surfaces and preserve mounting-hole spacing.</p>
+          <div class="figure-grid">
+            <figure class="case-figure">
+              <div class="media is-suspension has-photo">
+                <img src="assets/images/suspension-lathe-parts.jpg" alt="Turned tubes and inserts laid out on a workbench" loading="lazy" decoding="async" width="1200" height="1600">
+              </div>
+              <figcaption>Lathe-machined tubes and inserts staged for jig welding.</figcaption>
+            </figure>
+            <figure class="case-figure">
+              <div class="media is-suspension has-photo">
+                <img src="assets/images/suspension-cnc-bellcranks.jpg" alt="CNC-milled bellcranks and visible toolpaths in the surrounding stock" loading="lazy" decoding="async" width="1500" height="1999">
+              </div>
+              <figcaption>Bellcranks after CNC milling using our programmed CAM toolpaths.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="case-section" id="testing-and-validation">
+          <h2>Testing and validation</h2>
+          <p>I used a 3D scan of the monocoque to check the as-built suspension mounting points against the nominal locations. We also logged on-track data with the car’s data acquisition (DAQ) system and used it to build an MMD plot of yaw acceleration versus lateral acceleration.</p>
+          <div class="figure-grid">
+            <figure class="case-figure">
+              <div class="media is-suspension has-photo">
+                <img src="assets/images/suspension-monocoque-scan.png" alt="Color-mapped 3D scan of the monocoque with inspection locations marked" loading="lazy" decoding="async" width="1337" height="968">
+              </div>
+              <figcaption>3D scan used to check the position of the suspension mounts on the monocoque. <a href="assets/images/suspension-monocoque-scan.png" aria-label="Open the full-size monocoque scan">Open full size</a>.</figcaption>
+            </figure>
+            <figure class="case-figure">
+              <div class="media is-suspension has-photo">
+                <img src="assets/images/suspension-track-mmd.png" alt="MMD scatter plot showing yaw acceleration against lateral acceleration from track data" loading="lazy" decoding="async" width="1407" height="1185">
+              </div>
+              <figcaption>MMD plot of lateral acceleration and yaw acceleration derived from on-track DAQ data. <a href="assets/images/suspension-track-mmd.png" aria-label="Open the full-size on-track MMD plot">Open full size</a>.</figcaption>
             </figure>
           </div>
         </section>
